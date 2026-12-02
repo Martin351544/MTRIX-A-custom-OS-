@@ -1,0 +1,8 @@
+This is the handbook on how to use the MTRIX OS. this includes function definitions, how the kernel performs its operations and more.
+
+@1 FUNCTION DEFINITIONS:    
+
+__BOOTLOADER__
+
+__KERNEL__
+
